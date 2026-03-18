@@ -1,0 +1,5 @@
+Django
+PyPDF2
+docx2txt
+gunicorn
+whitenoise

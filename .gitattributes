@@ -1,0 +1,14 @@
+# Set default behavior to automatically normalize line endings
+* text=auto
+
+# Force text files to use LF in repo
+*.py text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+
+# Binary files (don’t convert)
+*.pdf binary
+*.jpg binary
+*.png binary
+*.ico binary
